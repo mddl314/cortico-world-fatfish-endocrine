@@ -1,0 +1,220 @@
+{
+  "tools": [
+    {
+      "name": "fatfish_endocrine",
+      "description": "查看或按用户要求调整鳍鳍的虚构身体状态。status 查看激素和疾病档位，preview 预览风格提示词，cycle 查看周期。可模拟激素脉冲、场景、疾病、处理措施、周期和心情变化。数值采用角色模拟刻度。",
+      "tags": [
+        "read",
+        "write",
+        "snapshot"
+      ],
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action"
+        ],
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "status",
+              "preview",
+              "cycle",
+              "push",
+              "inject",
+              "drug",
+              "scenario",
+              "trigger",
+              "relief",
+              "cure",
+              "cycleAdvance",
+              "cycleSet",
+              "cycleReset",
+              "mood",
+              "moodClear",
+              "mental",
+              "mentalClear"
+            ]
+          },
+          "hormone": {
+            "type": "string",
+            "enum": [
+              "crh",
+              "acth",
+              "adh",
+              "t4",
+              "pth",
+              "cortisol",
+              "epinephrine",
+              "insulin",
+              "testosterone",
+              "melatonin",
+              "thymosin",
+              "leptin",
+              "estradiol",
+              "progesterone",
+              "dopamine"
+            ]
+          },
+          "delta": {
+            "type": "number",
+            "minimum": -80,
+            "maximum": 80,
+            "description": "模拟刻度。inject 时限于 ±60，省略为 20。"
+          },
+          "drug": {
+            "type": "string",
+            "enum": [
+              "coffee",
+              "tea",
+              "melatonin",
+              "ibuprofen",
+              "levothyroxine",
+              "metformin",
+              "glucose",
+              "ors",
+              "propranolol",
+              "pill",
+              "prednisone",
+              "beer"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "enum": [
+              "stayUp",
+              "scare",
+              "full",
+              "calm"
+            ]
+          },
+          "disease": {
+            "type": "string",
+            "description": "疾病 slug，由 status 返回。"
+          },
+          "relief": {
+            "type": "string",
+            "description": "缓解方式 id，由 status 返回。"
+          },
+          "day": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 28
+          },
+          "n": {
+            "type": "integer",
+            "minimum": -27,
+            "maximum": 27,
+            "description": "推进天数。默认 1 天。"
+          },
+          "mood": {
+            "type": "string",
+            "maxLength": 32,
+            "description": "如 calm、happy、anxious。"
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 32
+          },
+          "intensity": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "valence": {
+            "type": "number"
+          },
+          "arousal": {
+            "type": "number"
+          },
+          "effects": {
+            "type": "array",
+            "maxItems": 15,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "hormone",
+                "delta"
+              ],
+              "properties": {
+                "hormone": {
+                  "type": "string",
+                  "enum": [
+                    "crh",
+                    "acth",
+                    "adh",
+                    "t4",
+                    "pth",
+                    "cortisol",
+                    "epinephrine",
+                    "insulin",
+                    "testosterone",
+                    "melatonin",
+                    "thymosin",
+                    "leptin",
+                    "estradiol",
+                    "progesterone",
+                    "dopamine"
+                  ]
+                },
+                "delta": {
+                  "type": "number",
+                  "minimum": -15,
+                  "maximum": 15
+                },
+                "tauSec": {
+                  "type": "number",
+                  "minimum": 30,
+                  "maximum": 1800
+                }
+              }
+            }
+          },
+          "load": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "protect": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "sensitization": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "none",
+              "depressive",
+              "anxiety",
+              "psychosis",
+              "manic",
+              "trauma",
+              "ocd",
+              "dissociative"
+            ]
+          }
+        }
+      },
+      "summary": {
+        "zh": "查看或调整鳍鳍的虚构内分泌状态。",
+        "en": "Read or adjust Qiqi’s fictional endocrine state."
+      }
+    }
+  ],
+  "events": [],
+  "prompts": [
+    {
+      "key": "worlds.fatfish-endocrine.envPrompt",
+      "title": "身体状态语气提示词",
+      "role": "envPrompt",
+      "content": "{{fatfish-endocrine.style}}\n"
+    }
+  ]
+}

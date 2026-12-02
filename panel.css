@@ -1,0 +1,19 @@
+.fatfish-endocrine fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.fatfish-endocrine h3 { margin: 0 0 .55rem; font-size: 1rem; }
+.fatfish-endocrine p { margin: .35rem 0; }
+.fatfish-endocrine section, .fatfish-endocrine fieldset > div > details { margin-block: 1rem; }
+.fatfish-endocrine .ffe-status:empty { display: none; }
+.fatfish-endocrine .ffe-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.fatfish-endocrine form { margin: .35rem 0; }
+.fatfish-endocrine .ffe-phases { padding: 0; list-style: none; }
+.fatfish-endocrine .ffe-phases li { padding: .2rem .45rem; }
+.fatfish-endocrine .ffe-phases [aria-current] { outline: 1px solid currentColor; border-radius: .35rem; }
+.fatfish-endocrine .ffe-grid { display: grid; gap: .4rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); margin-top: .55rem; }
+.fatfish-endocrine .ffe-grid details { padding: .45rem .6rem; border: 1px solid color-mix(in srgb, currentColor 25%, transparent); border-radius: .45rem; }
+.fatfish-endocrine summary { cursor: pointer; }
+.fatfish-endocrine input, .fatfish-endocrine select { padding: .25rem .35rem; font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .35rem; }
+.fatfish-endocrine option { color: CanvasText; background: Canvas; }
+.fatfish-endocrine input { width: 4.5rem; }
+.fatfish-endocrine meter { width: 55%; }
+.fatfish-endocrine canvas { display: block; max-width: 100%; }
+.fatfish-endocrine pre { white-space: pre-wrap; overflow-wrap: anywhere; }

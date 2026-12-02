@@ -1,0 +1,29 @@
+{
+  "name": "cortico-world-fatfish-endocrine",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "dsh-fatfish-endocrine 的 Cortico World 移植版。模拟角色的内分泌、月经周期和疾病。",
+  "license": "MIT",
+  "keywords": ["cortico-world", "cortico"],
+  "engines": { "node": ">=22" },
+  "main": "./index.js",
+  "files": ["index.js", "engine.js", "diseases.js", "panel.js", "panel.css", "env-prompt.md", "describe.json", "icon.svg", "CHANGELOG.md"],
+  "scripts": { "test": "node --test" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mddl314/cortico-world-fatfish-endocrine.git"
+  },
+  "homepage": "https://github.com/mddl314/cortico-world-fatfish-endocrine#readme",
+  "bugs": { "url": "https://github.com/mddl314/cortico-world-fatfish-endocrine/issues" },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" },
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "displayName": "大肥鱼内分泌",
+    "tags": ["companion"],
+    "describe": "describe.json",
+    "webUiClient": "panel.js",
+    "webUiStyle": "panel.css",
+    "icon": "icon.svg"
+  }
+}
