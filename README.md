@@ -1,6 +1,6 @@
 # 大肥鱼内分泌 · Cortico World 移植版
 
-这是 DeepSeek Harness 插件 `dsh-fatfish-endocrine` 的第三方 Cortico World 移植版。移植基于上游 0.8.0 的提交 `98b1833`。原作者和贡献者保有版权，原插件采用 MIT 许可。[原仓库](https://github.com/shiliman/dsh-fatfish-endocrine) · [移植基准](https://github.com/shiliman/dsh-fatfish-endocrine/tree/98b1833ff93b085af529952dd5884348bfcf38b8)
+本扩展由末地凋零移植。它基于 shiliman 的 DeepSeek Harness 插件 `dsh-fatfish-endocrine` 0.8.0（提交 `98b1833`）。原作者和贡献者保有上游版权，原插件采用 MIT 许可。[移植作者](https://github.com/mddl314) · [原仓库](https://github.com/shiliman/dsh-fatfish-endocrine) · [移植基准](https://github.com/shiliman/dsh-fatfish-endocrine/tree/98b1833ff93b085af529952dd5884348bfcf38b8)
 
 ## 安装
 
